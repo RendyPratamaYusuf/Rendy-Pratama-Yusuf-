@@ -34,6 +34,7 @@ Currently, I'm learning and exploring software development, especially web devel
 ### Connect With Me
 
 - GitHub: https://github.com/RendyPratamaYusuf
+- Email: rennn1710@gmail.com
 
 ---
 
